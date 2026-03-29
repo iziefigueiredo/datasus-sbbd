@@ -1,0 +1,669 @@
+2026-03-28 18:48:49 - INFO - __main__ - Iniciando Etapa 4: Carga ELT no DuckDB...
+2026-03-28 18:48:49 - INFO - data.pipeline_load - === PIPELINE DE CARGA SEMI-ELT ===
+2026-03-28 18:48:49 - INFO - data.pipeline_load -   Banco:   /home/isadora/DataVisSUS/sihrd5/sihrd5.duckdb
+2026-03-28 18:48:49 - INFO - data.pipeline_load -   Origem:  /home/isadora/DataVisSUS/sihrd5/data/raw/sih
+2026-03-28 18:48:49 - INFO - data.pipeline_load -   UFs:     AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO (27)
+2026-03-28 18:48:49 - INFO - data.pipeline_load -   Schema: 20 tabelas criadas
+2026-03-28 18:48:49 - INFO - data.pipeline_load - 
+  DIMENSÃO                   REGISTROS
+2026-03-28 18:48:49 - INFO - data.pipeline_load -   -------------------------------------
+2026-03-28 18:48:49 - INFO - data.pipeline_load -   municipios                     5,589
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   cid                           14,253
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   procedimentos                  5,394
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   especialidade                     70
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   nacionalidade                    332
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   instrucao                          4
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   raca_cor                           5
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   sexo                               3
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   vincprev                           6
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   contraceptivos                    12
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   car_int                            6
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   cbor                           2,813
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   marca_uti                         17
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   etnia                            264
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   complexidade                       3
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   tempo                          6,210
+2026-03-28 18:48:50 - INFO - data.pipeline_load - 
+  UF    PARQUETS  INTERNAÇÕES     ATENDIM.   TEMPO
+2026-03-28 18:48:50 - INFO - data.pipeline_load -   ------------------------------------------------
+2026-03-28 18:49:03 - INFO - data.pipeline_load -   AC         204      843,223      844,881   13.7s
+2026-03-28 18:49:24 - INFO - data.pipeline_load -   AL         204    2,844,294    2,960,272   20.3s
+2026-03-28 18:49:46 - INFO - data.pipeline_load -   AM         204    3,049,263    3,052,076   22.3s
+2026-03-28 18:49:58 - INFO - data.pipeline_load -   AP         204      661,638      661,638   11.9s
+2026-03-28 18:51:16 - INFO - data.pipeline_load -   BA         204   14,122,907   14,277,009   78.3s
+2026-03-28 18:52:00 - INFO - data.pipeline_load -   CE         204    8,383,557    8,484,423   43.2s
+2026-03-28 18:52:23 - INFO - data.pipeline_load -   DF         204    3,429,947    3,437,560   23.4s
+2026-03-28 18:52:51 - INFO - data.pipeline_load -   ES         204    3,948,529    3,998,702   28.3s
+2026-03-28 18:53:24 - INFO - data.pipeline_load -   GO         204    5,994,263    6,163,816   32.4s
+2026-03-28 18:54:03 - INFO - data.pipeline_load -   MA         204    7,161,154    7,250,404   38.9s
+2026-03-28 18:55:50 - INFO - data.pipeline_load -   MG         204   20,751,771   21,005,487  107.7s
+2026-03-28 18:56:14 - INFO - data.pipeline_load -   MS         204    2,869,013    2,891,068   23.4s
+2026-03-28 18:56:38 - INFO - data.pipeline_load -   MT         204    3,239,239    3,264,906   24.2s
+2026-03-28 18:57:34 - INFO - data.pipeline_load -   PA         204    8,396,331    8,398,861   56.7s
+2026-03-28 18:57:59 - INFO - data.pipeline_load -   PB         204    3,413,173    3,491,813   24.3s
+2026-03-28 18:58:47 - INFO - data.pipeline_load -   PE         204    9,279,518    9,480,518   48.2s
+2026-03-28 18:59:13 - INFO - data.pipeline_load -   PI         204    3,676,582    3,701,022   26.3s
+2026-03-28 19:00:33 - INFO - data.pipeline_load -   PR         204   13,702,029   14,015,201   79.1s
+2026-03-28 19:01:41 - INFO - data.pipeline_load -   RJ         204   11,805,628   12,485,902   68.9s
+2026-03-28 19:02:12 - INFO - data.pipeline_load -   RN         204    2,927,961    2,972,529   30.4s
+2026-03-28 19:02:32 - INFO - data.pipeline_load -   RO         204    1,864,965    1,864,965   20.3s
+2026-03-28 19:02:46 - INFO - data.pipeline_load -   RR         204      625,800      625,801   13.8s
+2026-03-28 19:04:10 - INFO - data.pipeline_load -   RS         204   12,604,636   12,683,710   83.7s
+2026-03-28 19:05:00 - INFO - data.pipeline_load -   SC         204    7,824,057    7,898,156   50.7s
+2026-03-28 19:05:26 - INFO - data.pipeline_load -   SE         204    1,633,447    1,651,201   25.1s
+2026-03-28 19:12:00 - INFO - data.pipeline_load -   SP         204   40,707,204   42,392,056  394.4s
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   TO         204    1,552,074    1,560,215   22.6s
+2026-03-28 19:12:24 - INFO - data.pipeline_load - 
+  Pós-processamento:
+2026-03-28 19:12:24 - INFO - data.pipeline_load -     Nomes: 3726/6973 hospitais com razão social
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   hospital                       6,973
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   socioeconomico                72,395
+2026-03-28 19:12:24 - INFO - data.pipeline_load - 
+==================================================
+2026-03-28 19:12:24 - INFO - data.pipeline_load - CARGA CONCLUÍDA
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   UFs:     27
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   Fatos:   197,312,203 internações | 201,514,192 atendimentos
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   Total:   398,940,744 linhas no banco
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   Banco:   /home/isadora/DataVisSUS/sihrd5/sihrd5.duckdb
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   Disco:   19352.3 MB
+2026-03-28 19:12:24 - INFO - data.pipeline_load -   Tempo:   1414.5s (23.6 min)
+2026-03-28 19:12:24 - INFO - data.pipeline_load - ==================================================
+2026-03-28 19:12:25 - INFO - data.pipeline_load -   [dbt] deps — pacotes já instalados, pulando.
+2026-03-28 19:12:25 - INFO - data.pipeline_load -   [dbt] T1 — testando sources (baseline)...
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  1 of 209 PASS dbt_utils_source_accepted_range_main_etnia_ETNIA__264__1 ......... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  2 of 209 PASS dbt_utils_source_accepted_range_main_internacoes_DIAS_PERM__0 .... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  3 of 209 PASS dbt_utils_source_accepted_range_main_internacoes_IDADE__150__0 ... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  4 of 209 PASS dbt_utils_source_accepted_range_main_internacoes_NACIONAL__350__0  [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  5 of 209 PASS dbt_utils_source_accepted_range_main_internacoes_NUM_FILHOS__0 ... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  6 of 209 PASS dbt_utils_source_accepted_range_main_internacoes_VAL_SH__0 ....... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  7 of 209 PASS dbt_utils_source_accepted_range_main_internacoes_VAL_SP__0 ....... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  8 of 209 PASS dbt_utils_source_accepted_range_main_internacoes_VAL_TOT__0 ...... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  9 of 209 PASS dbt_utils_source_accepted_range_main_internacoes_VAL_UTI__0 ...... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  10 of 209 PASS dbt_utils_source_accepted_range_main_municipios_latitude__5_27___33_75  [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  11 of 209 PASS dbt_utils_source_accepted_range_main_municipios_longitude___28_84___73_99  [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  12 of 209 PASS dbt_utils_source_accepted_range_main_nacionalidade_NACIONAL__350__0  [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  13 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_NU_ANO__2024__2008  [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  14 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_QT_LEITOS_SUS__0  [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  16 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_QT_NASCIDOS_VIVOS__0  [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  15 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_QT_MEDICOS__0  [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  17 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_QT_OBITOS_INFANTIS__0  [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  18 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_QT_POPULACAO__0  [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  19 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_VL_LEITOS_SUS_1000__0  [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  20 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_VL_MEDICOS_1000__0  [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  21 of 209 PASS dbt_utils_source_accepted_range_main_socioeconomico_VL_MORT_INFANTIL__0  [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  22 of 209 FAIL 1 dbt_utils_source_accepted_range_main_socioeconomico_VL_PIB_PERCAPITA__0  [[31mFAIL 1[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  23 of 209 PASS dbt_utils_source_accepted_range_main_tempo_ano__2024__2008 ...... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  24 of 209 PASS dbt_utils_source_accepted_range_main_tempo_data___2024_12_31____2008_01_01_  [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:28  25 of 209 PASS dbt_utils_source_accepted_range_main_tempo_mes__12__1 ........... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:29  26 of 209 PASS hospital_cnes_munic_mov ......................................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:30  27 of 209 FAIL 95206 internacoes_contracep1_sexo ............................... [[31mFAIL 95206[0m in 1.72s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:30  29 of 209 PASS internacoes_etnia_raca_cor ...................................... [[32mPASS[0m in 1.75s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:30  32 of 209 PASS internacoes_morte_cid_morte ..................................... [[32mPASS[0m in 0.03s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:31  28 of 209 PASS internacoes_dt_saida_dt_inter ................................... [[32mPASS[0m in 2.43s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:32  33 of 209 FAIL 322 internacoes_morte_false_cid_morte ........................... [[31mFAIL 322[0m in 1.96s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:32  34 of 209 PASS internacoes_nasc_dt_inter ....................................... [[32mPASS[0m in 1.47s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  35 of 209 PASS internacoes_raca_cor_etnia ...................................... [[32mPASS[0m in 0.41s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  30 of 209 FAIL 81644451 internacoes_gestrisco_sexo ............................. [[31mFAIL 81644451[0m in 4.19s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  36 of 209 FAIL 11452 internacoes_uti_int_to_dias_perm .......................... [[31mFAIL 11452[0m in 0.66s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  39 of 209 ERROR source_accepted_range_main_internacoes_ETNIA__264__1 ........... [[31mERROR[0m in 0.02s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  40 of 209 PASS source_accepted_values_main_cid_RESTRSEXO__1__3__5 .............. [[32mPASS[0m in 0.05s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  41 of 209 PASS source_accepted_values_main_cid_TP_NIVEL__CAT__SUBCAT ........... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  31 of 209 FAIL 1865277 internacoes_idade ....................................... [[31mFAIL 1865277[0m in 3.00s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  43 of 209 PASS source_accepted_values_main_contraceptivos_CONTRACEPTIVO__1__2__3__4__5__6__7__8__9__10__11__12  [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  37 of 209 FAIL 673568 internacoes_uti_int_to_marca_uti ......................... [[31mFAIL 673568[0m in 0.60s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  42 of 209 PASS source_accepted_values_main_complexidade_COMPLEX__01__02__03 .... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  44 of 209 PASS source_accepted_values_main_especialidade_ESPEC__1__2__3__4__5__6__7__8__9__10__11__12__13__14__15__16__31__32__33__34__35__36__37__38__39__40__41__42__43__44__45__46__47__48__49__61__62__63__64__65__66__67__68__69__70__71__72__73__74__75__76__77__78__79__80__81__82__83__84__85__86__87__88__89__90__91__92__93__94__95  [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  45 of 209 PASS source_accepted_values_main_instrucao_INSTRU__1__2__3__4 ........ [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  38 of 209 FAIL 95115 internacoes_val_uti_marca_uti ............................. [[31mFAIL 95115[0m in 0.63s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:33  46 of 209 PASS source_accepted_values_main_internacoes_CAR_INT__1__2__3__4__5__6  [[32mPASS[0m in 0.20s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:34  48 of 209 FAIL 2 source_accepted_values_main_internacoes_CONTRACEP1__1__2__3__4__5__6__7__8__9__10__11__12  [[31mFAIL 2[0m in 0.50s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:34  49 of 209 FAIL 2 source_accepted_values_main_internacoes_CONTRACEP2__1__2__3__4__5__6__7__8__9__10__11__12  [[31mFAIL 2[0m in 0.56s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:34  51 of 209 PASS source_accepted_values_main_internacoes_GESTRISCO__0__1 ......... [[32mPASS[0m in 0.39s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:34  47 of 209 FAIL 1 source_accepted_values_main_internacoes_COMPLEX__01__02__03 ... [[31mFAIL 1[0m in 0.97s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:34  52 of 209 PASS source_accepted_values_main_internacoes_IND_VDRL__0__1 .......... [[32mPASS[0m in 0.46s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:35  53 of 209 FAIL 5 source_accepted_values_main_internacoes_INSTRU__1__2__3__4 .... [[31mFAIL 5[0m in 0.56s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:35  54 of 209 PASS source_accepted_values_main_internacoes_MARCA_UTI__0__51__52__74__75__76__77__78__79__80__81__82__83__85__86__99__1  [[32mPASS[0m in 0.71s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:35  55 of 209 PASS source_accepted_values_main_internacoes_MORTE__0__1 ............. [[32mPASS[0m in 0.69s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:35  56 of 209 FAIL 1 source_accepted_values_main_internacoes_RACA_COR__1__2__3__4__5  [[31mFAIL 1[0m in 0.61s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:35  59 of 209 PASS source_accepted_values_main_marca_uti_MARCA_UTI__0__1__51__52__74__75__76__77__78__79__80__81__82__83__85__86__99  [[32mPASS[0m in 0.04s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  60 of 209 FAIL 11 source_accepted_values_main_municipios_SG_UF__AC__AL__AM__AP__BA__CE__DF__ES__GO__MA__MG__MS__MT__PA__PB__PE__PI__PR__RJ__RN__RO__RR__RS__SC__SE__SP__TO  [[31mFAIL 11[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  61 of 209 PASS source_accepted_values_main_raca_cor_RACA_COR__1__2__3__4__5 .... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  57 of 209 PASS source_accepted_values_main_internacoes_SEXO__1__3 .............. [[32mPASS[0m in 0.62s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  58 of 209 FAIL 1 source_accepted_values_main_internacoes_VINCPREV__1__2__3__4__5__6  [[31mFAIL 1[0m in 0.61s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  63 of 209 PASS source_accepted_values_main_tempo_dia_semana__1__2__3__4__5__6__7  [[32mPASS[0m in 0.11s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  62 of 209 FAIL 1 source_accepted_values_main_sexo_SEXO__1__3 ................... [[31mFAIL 1[0m in 0.12s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  64 of 209 PASS source_accepted_values_main_tempo_trimestre__1__2__3__4 ......... [[32mPASS[0m in 0.11s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  66 of 209 PASS source_not_null_main_car_int_CAR_INT ............................ [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  65 of 209 PASS source_accepted_values_main_vincprev_VINCPREV__1__2__3__4__5__6 . [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  67 of 209 PASS source_not_null_main_car_int_DESCRICAO .......................... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  68 of 209 PASS source_not_null_main_cbor_CBOR .................................. [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  69 of 209 PASS source_not_null_main_cbor_DESCRICAO ............................. [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  50 of 209 FAIL 1 source_accepted_values_main_internacoes_ESPEC__1__2__3__4__5__6__7__8__9__10__11__12__13__14__15__16__31__32__33__34__35__36__37__38__39__40__41__42__43__44__45__46__47__48__49__61__62__63__64__65__66__67__68__69__70__71__72__73__74__75__76__77__78__79__80__81__82__83__84__85__86__87__88__89__90__91__92__93__94__95  [[31mFAIL 1[0m in 2.49s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  70 of 209 PASS source_not_null_main_cid_CID .................................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  71 of 209 PASS source_not_null_main_cid_DESCRICAO .............................. [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  72 of 209 PASS source_not_null_main_cid_RESTRSEXO .............................. [[32mPASS[0m in 0.05s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  73 of 209 PASS source_not_null_main_cid_TP_NIVEL ............................... [[32mPASS[0m in 0.05s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  74 of 209 PASS source_not_null_main_complexidade_COMPLEX ....................... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  75 of 209 PASS source_not_null_main_complexidade_DESCRICAO ..................... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  76 of 209 PASS source_not_null_main_contraceptivos_CONTRACEPTIVO ............... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  77 of 209 PASS source_not_null_main_contraceptivos_DESCRICAO ................... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  78 of 209 PASS source_not_null_main_especialidade_DESCRICAO .................... [[32mPASS[0m in 0.05s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  79 of 209 PASS source_not_null_main_especialidade_ESPEC ........................ [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  80 of 209 PASS source_not_null_main_etnia_DESCRICAO ............................ [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  81 of 209 PASS source_not_null_main_etnia_ETNIA ................................ [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  82 of 209 PASS source_not_null_main_hospital_CNES .............................. [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  83 of 209 PASS source_not_null_main_hospital_MUNIC_MOV ......................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  84 of 209 PASS source_not_null_main_instrucao_DESCRICAO ........................ [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  85 of 209 PASS source_not_null_main_instrucao_INSTRU ........................... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  86 of 209 PASS source_not_null_main_internacao_procedimento_N_AIH .............. [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  87 of 209 PASS source_not_null_main_internacao_procedimento_PROC_REA ........... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  88 of 209 PASS source_not_null_main_internacao_procedimento_id_atendimento ..... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  89 of 209 PASS source_not_null_main_internacoes_CAR_INT ........................ [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  90 of 209 PASS source_not_null_main_internacoes_CNES ........................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  91 of 209 PASS source_not_null_main_internacoes_COMPLEX ........................ [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:36  92 of 209 PASS source_not_null_main_internacoes_CONTRACEP1 ..................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  93 of 209 PASS source_not_null_main_internacoes_CONTRACEP2 ..................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  94 of 209 PASS source_not_null_main_internacoes_DIAG_PRINC ..................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  95 of 209 PASS source_not_null_main_internacoes_DIAS_PERM ...................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  96 of 209 PASS source_not_null_main_internacoes_DT_INTER ....................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  98 of 209 PASS source_not_null_main_internacoes_ESPEC .......................... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  97 of 209 PASS source_not_null_main_internacoes_DT_SAIDA ....................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  99 of 209 PASS source_not_null_main_internacoes_GESTRISCO ...................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  100 of 209 PASS source_not_null_main_internacoes_IDADE ......................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  101 of 209 PASS source_not_null_main_internacoes_IND_VDRL ...................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  102 of 209 PASS source_not_null_main_internacoes_INSTRU ........................ [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  103 of 209 PASS source_not_null_main_internacoes_MARCA_UTI ..................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  104 of 209 PASS source_not_null_main_internacoes_MORTE ......................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  105 of 209 PASS source_not_null_main_internacoes_MUNIC_RES ..................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  106 of 209 PASS source_not_null_main_internacoes_NACIONAL ...................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  107 of 209 PASS source_not_null_main_internacoes_NUM_FILHOS .................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  108 of 209 PASS source_not_null_main_internacoes_N_AIH ......................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  110 of 209 PASS source_not_null_main_internacoes_SEXO .......................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  109 of 209 PASS source_not_null_main_internacoes_RACA_COR ...................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  111 of 209 PASS source_not_null_main_internacoes_VAL_SH ........................ [[32mPASS[0m in 0.17s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  112 of 209 PASS source_not_null_main_internacoes_VAL_SP ........................ [[32mPASS[0m in 0.15s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  113 of 209 PASS source_not_null_main_internacoes_VAL_TOT ....................... [[32mPASS[0m in 0.13s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  114 of 209 PASS source_not_null_main_internacoes_VAL_UTI ....................... [[32mPASS[0m in 0.14s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  115 of 209 PASS source_not_null_main_internacoes_VINCPREV ...................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  116 of 209 PASS source_not_null_main_marca_uti_DESCRICAO ....................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  118 of 209 PASS source_not_null_main_municipios_CO_MUNICIPIO_6D ................ [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  117 of 209 PASS source_not_null_main_marca_uti_MARCA_UTI ....................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  119 of 209 FAIL 18 source_not_null_main_municipios_CO_MUNICIPIO_7D ............. [[31mFAIL 18[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  120 of 209 PASS source_not_null_main_municipios_NO_MUNICIPIO ................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  121 of 209 PASS source_not_null_main_municipios_SG_UF .......................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  122 of 209 PASS source_not_null_main_nacionalidade_DESCRICAO ................... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  123 of 209 PASS source_not_null_main_nacionalidade_NACIONAL .................... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  124 of 209 PASS source_not_null_main_procedimentos_NOME_PROC ................... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  125 of 209 PASS source_not_null_main_procedimentos_PROC_REA .................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  126 of 209 PASS source_not_null_main_raca_cor_DESCRICAO ........................ [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  127 of 209 PASS source_not_null_main_raca_cor_RACA_COR ......................... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  128 of 209 PASS source_not_null_main_sexo_DESCRICAO ............................ [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  129 of 209 PASS source_not_null_main_sexo_SEXO ................................. [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  130 of 209 PASS source_not_null_main_socioeconomico_CO_MUNICIPIO_6D ............ [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  131 of 209 PASS source_not_null_main_socioeconomico_NU_ANO ..................... [[32mPASS[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  132 of 209 FAIL 26535 source_not_null_main_socioeconomico_QT_LEITOS_SUS ........ [[31mFAIL 26535[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  133 of 209 FAIL 685 source_not_null_main_socioeconomico_QT_MEDICOS ............. [[31mFAIL 685[0m in 0.07s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  134 of 209 PASS source_not_null_main_socioeconomico_QT_NASCIDOS_VIVOS .......... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:37  135 of 209 PASS source_not_null_main_socioeconomico_QT_OBITOS_INFANTIS ......... [[32mPASS[0m in 0.06s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  136 of 209 PASS source_not_null_main_socioeconomico_QT_POPULACAO ............... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  137 of 209 PASS source_not_null_main_tempo_ano ................................. [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  138 of 209 PASS source_not_null_main_tempo_data ................................ [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  139 of 209 PASS source_not_null_main_tempo_dia_semana .......................... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  140 of 209 PASS source_not_null_main_tempo_mes ................................. [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  141 of 209 PASS source_not_null_main_tempo_trimestre ........................... [[32mPASS[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  142 of 209 PASS source_not_null_main_vincprev_DESCRICAO ........................ [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  143 of 209 PASS source_not_null_main_vincprev_VINCPREV ......................... [[32mPASS[0m in 0.09s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  144 of 209 FAIL 23 source_relationships_main_hospital_MUNIC_MOV__CO_MUNICIPIO_6D__source_main_municipios_  [[31mFAIL 23[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:38  145 of 209 FAIL 17535 source_relationships_main_internacao_procedimento_PROC_REA__PROC_REA__source_main_procedimentos_  [[31mFAIL 17535[0m in 0.62s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:39  146 of 209 PASS source_relationships_main_internacoes_CAR_INT__CAR_INT__source_main_car_int_  [[32mPASS[0m in 1.12s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:44  147 of 209 FAIL 197291930 source_relationships_main_internacoes_CBOR__CBOR__source_main_cbor_  [[31mFAIL 197291930[0m in 6.30s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:44  149 of 209 FAIL 195204833 source_relationships_main_internacoes_CID_NOTIF__CID__source_main_cid_  [[31mFAIL 195204833[0m in 5.92s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:44  150 of 209 PASS source_relationships_main_internacoes_CNES__CNES__source_main_hospital_  [[32mPASS[0m in 5.48s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:45  148 of 209 FAIL 194468544 source_relationships_main_internacoes_CID_MORTE__CID__source_main_cid_  [[31mFAIL 194468544[0m in 7.36s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:45  151 of 209 FAIL 12 source_relationships_main_internacoes_COMPLEX__COMPLEX__source_main_complexidade_  [[31mFAIL 12[0m in 1.17s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:46  152 of 209 FAIL 195191469 source_relationships_main_internacoes_CONTRACEP1__CONTRACEPTIVO__source_main_contraceptivos_  [[31mFAIL 195191469[0m in 1.43s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:46  153 of 209 FAIL 195927632 source_relationships_main_internacoes_CONTRACEP2__CONTRACEPTIVO__source_main_contraceptivos_  [[31mFAIL 195927632[0m in 1.53s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:50  155 of 209 FAIL 128379719 source_relationships_main_internacoes_DIAGSEC2__CID__source_main_cid_  [[31mFAIL 128379719[0m in 5.20s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:51  156 of 209 FAIL 130045207 source_relationships_main_internacoes_DIAGSEC3__CID__source_main_cid_  [[31mFAIL 130045207[0m in 5.34s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:54  154 of 209 FAIL 106346970 source_relationships_main_internacoes_DIAGSEC1__CID__source_main_cid_  [[31mFAIL 106346970[0m in 8.79s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:54  157 of 209 FAIL 130672665 source_relationships_main_internacoes_DIAGSEC4__CID__source_main_cid_  [[31mFAIL 130672665[0m in 8.46s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:54  158 of 209 FAIL 130943758 source_relationships_main_internacoes_DIAGSEC5__CID__source_main_cid_  [[31mFAIL 130943758[0m in 4.01s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:55  159 of 209 FAIL 131053254 source_relationships_main_internacoes_DIAGSEC6__CID__source_main_cid_  [[31mFAIL 131053254[0m in 3.56s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:56  160 of 209 FAIL 131092305 source_relationships_main_internacoes_DIAGSEC7__CID__source_main_cid_  [[31mFAIL 131092305[0m in 2.02s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:58  163 of 209 FAIL 1761 source_relationships_main_internacoes_DIAG_PRINC__CID__source_main_cid_  [[31mFAIL 1761[0m in 3.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:12:59  161 of 209 FAIL 131115093 source_relationships_main_internacoes_DIAGSEC8__CID__source_main_cid_  [[31mFAIL 131115093[0m in 5.20s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:00  165 of 209 FAIL 2818 source_relationships_main_internacoes_ESPEC__ESPEC__source_main_especialidade_  [[31mFAIL 2818[0m in 2.44s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:00  162 of 209 FAIL 131117080 source_relationships_main_internacoes_DIAGSEC9__CID__source_main_cid_  [[31mFAIL 131117080[0m in 5.84s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:01  168 of 209 PASS source_relationships_main_internacoes_MARCA_UTI__MARCA_UTI__source_main_marca_uti_  [[32mPASS[0m in 0.93s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:01  164 of 209 FAIL 186853641 source_relationships_main_internacoes_DIAG_SECUN__CID__source_main_cid_  [[31mFAIL 186853641[0m in 5.40s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:02  167 of 209 FAIL 195191299 source_relationships_main_internacoes_INSTRU__INSTRU__source_main_instrucao_  [[31mFAIL 195191299[0m in 1.45s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:02  166 of 209 FAIL 167078052 source_relationships_main_internacoes_ETNIA__ETNIA__source_main_etnia_  [[31mFAIL 167078052[0m in 2.12s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:02  170 of 209 FAIL 17 source_relationships_main_internacoes_NACIONAL__NACIONAL__source_main_nacionalidade_  [[31mFAIL 17[0m in 0.47s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:03  169 of 209 FAIL 1262450 source_relationships_main_internacoes_MUNIC_RES__CO_MUNICIPIO_6D__source_main_municipios_  [[31mFAIL 1262450[0m in 1.61s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:03  172 of 209 FAIL 48509636 source_relationships_main_internacoes_RACA_COR__RACA_COR__source_main_raca_cor_  [[31mFAIL 48509636[0m in 1.35s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:03  173 of 209 PASS source_relationships_main_internacoes_SEXO__SEXO__source_main_sexo_  [[32mPASS[0m in 1.40s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:03  175 of 209 PASS source_relationships_main_socioeconomico_CO_MUNICIPIO_6D__CO_MUNICIPIO_6D__source_main_municipios_  [[32mPASS[0m in 0.36s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  176 of 209 PASS source_unique_main_car_int_CAR_INT ............................. [[32mPASS[0m in 0.33s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  177 of 209 PASS source_unique_main_car_int_DESCRICAO ........................... [[32mPASS[0m in 0.20s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  178 of 209 PASS source_unique_main_cbor_CBOR ................................... [[32mPASS[0m in 0.25s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  179 of 209 FAIL 73 source_unique_main_cbor_DESCRICAO ........................... [[31mFAIL 73[0m in 0.27s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  180 of 209 PASS source_unique_main_cid_CID ..................................... [[32mPASS[0m in 0.12s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  181 of 209 FAIL 293 source_unique_main_cid_DESCRICAO ........................... [[31mFAIL 293[0m in 0.23s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  182 of 209 PASS source_unique_main_complexidade_COMPLEX ........................ [[32mPASS[0m in 0.17s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  184 of 209 PASS source_unique_main_contraceptivos_CONTRACEPTIVO ................ [[32mPASS[0m in 0.16s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  183 of 209 PASS source_unique_main_complexidade_DESCRICAO ...................... [[32mPASS[0m in 0.28s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:04  185 of 209 PASS source_unique_main_contraceptivos_DESCRICAO .................... [[32mPASS[0m in 0.24s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:05  186 of 209 FAIL 7 source_unique_main_especialidade_DESCRICAO ................... [[31mFAIL 7[0m in 0.31s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:05  187 of 209 PASS source_unique_main_especialidade_ESPEC ......................... [[32mPASS[0m in 0.33s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:05  174 of 209 FAIL 197291930 source_relationships_main_internacoes_VINCPREV__VINCPREV__source_main_vincprev_  [[31mFAIL 197291930[0m in 2.14s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:05  188 of 209 PASS source_unique_main_etnia_DESCRICAO ............................. [[32mPASS[0m in 0.35s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:05  189 of 209 PASS source_unique_main_etnia_ETNIA ................................. [[32mPASS[0m in 0.32s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:05  190 of 209 PASS source_unique_main_hospital_CNES ............................... [[32mPASS[0m in 0.33s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:05  191 of 209 PASS source_unique_main_instrucao_DESCRICAO ......................... [[32mPASS[0m in 0.33s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:06  192 of 209 PASS source_unique_main_instrucao_INSTRU ............................ [[32mPASS[0m in 0.31s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:06  195 of 209 PASS source_unique_main_marca_uti_DESCRICAO ......................... [[32mPASS[0m in 0.23s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:06  196 of 209 PASS source_unique_main_marca_uti_MARCA_UTI ......................... [[32mPASS[0m in 0.14s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:06  197 of 209 PASS source_unique_main_municipios_CO_MUNICIPIO_6D .................. [[32mPASS[0m in 0.17s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:06  198 of 209 PASS source_unique_main_municipios_CO_MUNICIPIO_7D .................. [[32mPASS[0m in 0.18s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:06  199 of 209 FAIL 1 source_unique_main_nacionalidade_DESCRICAO ................... [[31mFAIL 1[0m in 0.19s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:07  200 of 209 PASS source_unique_main_nacionalidade_NACIONAL ...................... [[32mPASS[0m in 0.21s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:07  201 of 209 FAIL 153 source_unique_main_procedimentos_NOME_PROC ................. [[31mFAIL 153[0m in 0.13s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:07  202 of 209 PASS source_unique_main_procedimentos_PROC_REA ...................... [[32mPASS[0m in 0.13s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:07  203 of 209 PASS source_unique_main_raca_cor_DESCRICAO .......................... [[32mPASS[0m in 0.11s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:07  204 of 209 PASS source_unique_main_raca_cor_RACA_COR ........................... [[32mPASS[0m in 0.10s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:07  205 of 209 FAIL 1 source_unique_main_sexo_DESCRICAO ............................ [[31mFAIL 1[0m in 0.08s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:07  206 of 209 PASS source_unique_main_sexo_SEXO ................................... [[32mPASS[0m in 0.13s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:08  207 of 209 PASS source_unique_main_tempo_data .................................. [[32mPASS[0m in 0.11s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:08  208 of 209 PASS source_unique_main_vincprev_DESCRICAO .......................... [[32mPASS[0m in 0.18s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:08  209 of 209 PASS source_unique_main_vincprev_VINCPREV ........................... [[32mPASS[0m in 0.12s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:15  194 of 209 PASS source_unique_main_internacoes_N_AIH ........................... [[32mPASS[0m in 9.35s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:19  193 of 209 PASS source_unique_main_internacao_procedimento_id_atendimento ...... [[32mPASS[0m in 13.49s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:19  171 of 209 PASS source_relationships_main_internacoes_N_AIH__N_AIH__source_main_internacao_procedimento_  [[32mPASS[0m in 17.67s]
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:19  [31mCompleted with 53 errors, 0 partial successes, and 0 warnings:[0m
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt T1] [0m22:13:19  Done. PASS=156 WARN=0 ERROR=53 SKIP=0 NO-OP=0 TOTAL=209
+2026-03-28 19:13:23 - INFO - data.pipeline_load -   [dbt] seed — carregando tabelas auxiliares...
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:24  Running with dbt=1.11.6
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:24  Registered adapter: duckdb=1.10.1
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25  Found 13 models, 1 seed, 256 data tests, 20 sources, 590 macros
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25  Concurrency: 4 threads (target='dev')
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25  1 of 1 START seed file main.cid_manuais ........................................ [RUN]
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25  1 of 1 OK loaded seed file main.cid_manuais .................................... [[32mINSERT 12[0m in 0.05s]
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25  Finished running 1 seed in 0 hours 0 minutes and 0.18 seconds (0.18s).
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25  [32mCompleted successfully[0m
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt seed] [0m22:13:25  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+2026-03-28 19:13:27 - INFO - data.pipeline_load -   [dbt] T2 — aplicando correções...
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:28  3 of 13 OK created sql table model main.stg_complexidade ....................... [[32mOK[0m in 0.11s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:28  2 of 13 OK created sql table model main.stg_cid ................................ [[32mOK[0m in 0.13s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:28  1 of 13 OK created sql table model main.stg_cbor ............................... [[32mOK[0m in 0.14s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:28  4 of 13 OK created sql table model main.stg_contraceptivos ..................... [[32mOK[0m in 0.14s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:29  5 of 13 OK created sql table model main.stg_especialidade ...................... [[32mOK[0m in 0.09s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:29  6 of 13 OK created sql table model main.stg_etnia .............................. [[32mOK[0m in 0.10s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:29  7 of 13 OK created sql table model main.stg_hospital ........................... [[32mOK[0m in 0.10s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:29  8 of 13 OK created sql table model main.stg_instrucao .......................... [[32mOK[0m in 0.10s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:29  10 of 13 OK created sql table model main.stg_nacionalidade ..................... [[32mOK[0m in 0.09s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:29  12 of 13 OK created sql table model main.stg_sexo .............................. [[32mOK[0m in 0.15s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:29  11 of 13 OK created sql table model main.stg_raca_cor .......................... [[32mOK[0m in 0.17s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:13:29  13 of 13 OK created sql table model main.stg_vincprev .......................... [[32mOK[0m in 0.49s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:15:45  9 of 13 OK created sql table model main.stg_internacoes ........................ [[32mOK[0m in 136.60s]
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:15:45  [32mCompleted successfully[0m
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt T2 run] [0m22:15:45  Done. PASS=13 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=13
+2026-03-28 19:15:50 - INFO - data.pipeline_load -   [dbt] T2 — testando staging...
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:52  1 of 47 ERROR accepted_range_stg_internacoes_ETNIA__264__0 ..................... [[31mERROR[0m in 0.07s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:52  3 of 47 PASS accepted_values_stg_instrucao_INSTRU__0__1__2__3__4 ............... [[32mPASS[0m in 0.11s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:52  2 of 47 PASS accepted_values_stg_contraceptivos_CONTRACEPTIVO__0__1__2__3__4__5__6__7__8__9__10__11__12  [[32mPASS[0m in 0.11s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:53  4 of 47 PASS accepted_values_stg_internacoes_COMPLEX__00__01__02__03 ........... [[32mPASS[0m in 0.56s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:53  6 of 47 PASS accepted_values_stg_internacoes_CONTRACEP2__0__1__2__3__4__5__6__7__8__9__10__11__12  [[32mPASS[0m in 0.91s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:53  5 of 47 PASS accepted_values_stg_internacoes_CONTRACEP1__0__1__2__3__4__5__6__7__8__9__10__11__12  [[32mPASS[0m in 0.97s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:53  8 of 47 PASS accepted_values_stg_internacoes_INSTRU__0__1__2__3__4 ............. [[32mPASS[0m in 0.67s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:53  11 of 47 PASS accepted_values_stg_raca_cor_RACA_COR__0__1__2__3__4__5 .......... [[32mPASS[0m in 0.04s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:53  12 of 47 PASS accepted_values_stg_sexo_SEXO__0__1__3 ........................... [[32mPASS[0m in 0.05s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:53  13 of 47 PASS accepted_values_stg_vincprev_VINCPREV__0__1__2__3__4__5__6 ....... [[32mPASS[0m in 0.04s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:53  14 of 47 PASS dbt_utils_accepted_range_stg_nacionalidade_NACIONAL__350__0 ...... [[32mPASS[0m in 0.05s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:54  10 of 47 PASS accepted_values_stg_internacoes_VINCPREV__0__1__2__3__4__5__6 .... [[32mPASS[0m in 0.56s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:54  9 of 47 PASS accepted_values_stg_internacoes_RACA_COR__0__1__2__3__4__5 ........ [[32mPASS[0m in 0.72s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:55  7 of 47 FAIL 1 accepted_values_stg_internacoes_ESPEC__1__2__3__4__5__6__7__8__9__10__11__12__13__14__15__16__31__32__33__34__35__36__37__38__39__40__41__42__43__44__45__46__47__48__49__61__62__63__64__65__66__67__68__69__70__71__72__73__74__75__76__77__78__79__80__81__82__83__84__85__86__87__88__89__90__91__92__93__94__95  [[31mFAIL 1[0m in 2.56s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:55  15 of 47 FAIL 95157 internacoes_contracep1_sexo_aud2 ........................... [[31mFAIL 95157[0m in 1.68s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:56  18 of 47 PASS internacoes_morte_false_cid_morte_aud2 ........................... [[32mPASS[0m in 1.17s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:15:56  19 of 47 FAIL 11452 internacoes_uti_int_to_dias_perm_aud2 ...................... [[31mFAIL 11452[0m in 1.33s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:05  20 of 47 FAIL 673568 internacoes_uti_int_to_marca_uti_aud2 ..................... [[31mFAIL 673568[0m in 8.83s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:05  16 of 47 FAIL 81644451 internacoes_gestrisco_sexo_aud2 ......................... [[31mFAIL 81644451[0m in 11.53s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:05  21 of 47 FAIL 95115 internacoes_val_uti_marca_uti_aud2 ......................... [[31mFAIL 95115[0m in 8.73s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:05  17 of 47 FAIL 1865277 internacoes_idade_aud2 ................................... [[31mFAIL 1865277[0m in 11.50s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:05  22 of 47 PASS relationships_stg_hospital_MUNIC_MOV__CO_MUNICIPIO_6D__source_main_municipios_  [[32mPASS[0m in 0.58s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:06  23 of 47 PASS relationships_stg_internacoes_CBOR__CBOR__ref_stg_cbor_ .......... [[32mPASS[0m in 0.38s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:06  24 of 47 PASS relationships_stg_internacoes_CID_MORTE__CID__source_main_cid_ ... [[32mPASS[0m in 0.71s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:06  26 of 47 PASS relationships_stg_internacoes_COMPLEX__COMPLEX__ref_stg_complexidade_  [[32mPASS[0m in 0.82s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:06  25 of 47 PASS relationships_stg_internacoes_CID_NOTIF__CID__source_main_cid_ ... [[32mPASS[0m in 1.16s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:06  27 of 47 PASS relationships_stg_internacoes_CONTRACEP1__CONTRACEPTIVO__ref_stg_contraceptivos_  [[32mPASS[0m in 0.90s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:07  28 of 47 PASS relationships_stg_internacoes_CONTRACEP2__CONTRACEPTIVO__ref_stg_contraceptivos_  [[32mPASS[0m in 0.69s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:07  29 of 47 PASS relationships_stg_internacoes_DIAGSEC1__CID__source_main_cid_ .... [[32mPASS[0m in 0.81s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:07  30 of 47 PASS relationships_stg_internacoes_DIAGSEC2__CID__source_main_cid_ .... [[32mPASS[0m in 0.76s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:07  31 of 47 PASS relationships_stg_internacoes_DIAGSEC3__CID__source_main_cid_ .... [[32mPASS[0m in 0.84s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:07  32 of 47 PASS relationships_stg_internacoes_DIAGSEC4__CID__source_main_cid_ .... [[32mPASS[0m in 0.79s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:08  33 of 47 PASS relationships_stg_internacoes_DIAGSEC5__CID__source_main_cid_ .... [[32mPASS[0m in 0.80s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:08  34 of 47 PASS relationships_stg_internacoes_DIAGSEC6__CID__source_main_cid_ .... [[32mPASS[0m in 0.63s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:08  35 of 47 PASS relationships_stg_internacoes_DIAGSEC7__CID__source_main_cid_ .... [[32mPASS[0m in 0.60s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:08  36 of 47 PASS relationships_stg_internacoes_DIAGSEC8__CID__source_main_cid_ .... [[32mPASS[0m in 0.49s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:08  37 of 47 PASS relationships_stg_internacoes_DIAGSEC9__CID__source_main_cid_ .... [[32mPASS[0m in 0.25s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:09  39 of 47 PASS relationships_stg_internacoes_DIAG_SECUN__CID__source_main_cid_ .. [[32mPASS[0m in 0.66s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:09  40 of 47 PASS relationships_stg_internacoes_ESPEC__ESPEC__ref_stg_especialidade_  [[32mPASS[0m in 0.75s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:09  41 of 47 FAIL 121 relationships_stg_internacoes_ETNIA__ETNIA__ref_stg_etnia_ ... [[31mFAIL 121[0m in 1.08s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:09  42 of 47 PASS relationships_stg_internacoes_INSTRU__INSTRU__ref_stg_instrucao_ . [[32mPASS[0m in 0.63s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:10  38 of 47 PASS relationships_stg_internacoes_DIAG_PRINC__CID__ref_stg_cid_ ...... [[32mPASS[0m in 1.82s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:10  43 of 47 PASS relationships_stg_internacoes_MUNIC_RES__CO_MUNICIPIO_6D__source_main_municipios_  [[32mPASS[0m in 1.43s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:10  47 of 47 PASS unique_stg_sexo_DESCRICAO ........................................ [[32mPASS[0m in 0.10s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:10  44 of 47 PASS relationships_stg_internacoes_NACIONAL__NACIONAL__ref_stg_nacionalidade_  [[32mPASS[0m in 1.14s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:10  45 of 47 PASS relationships_stg_internacoes_RACA_COR__RACA_COR__ref_stg_raca_cor_  [[32mPASS[0m in 1.11s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:10  46 of 47 PASS relationships_stg_internacoes_VINCPREV__VINCPREV__ref_stg_vincprev_  [[32mPASS[0m in 0.70s]
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:10  [31mCompleted with 9 errors, 0 partial successes, and 0 warnings:[0m
+2026-03-28 19:16:14 - INFO - data.pipeline_load -   [dbt T2 test] [0m22:16:10  Done. PASS=38 WARN=0 ERROR=9 SKIP=0 NO-OP=0 TOTAL=47
+2026-03-28 19:16:14 - INFO - __main__ - Etapa 4: Carga ELT no DuckDB concluida com sucesso.
+2026-03-29 17:38:53 - INFO - __main__ - Iniciando Etapa 4: Carga ELT no DuckDB...
+2026-03-29 17:38:53 - INFO - data.pipeline_load - === PIPELINE DE CARGA SEMI-ELT ===
+2026-03-29 17:38:53 - INFO - data.pipeline_load -   Banco:   /home/isadora/DataVisSUS/sihrd5/sihrd5.duckdb
+2026-03-29 17:38:53 - INFO - data.pipeline_load -   Origem:  /home/isadora/DataVisSUS/sihrd5/data/raw/sih
+2026-03-29 17:38:53 - INFO - data.pipeline_load -   UFs:     AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO (27)
+2026-03-29 17:38:53 - INFO - data.pipeline_load -   Schema: 20 tabelas criadas
+2026-03-29 17:38:53 - INFO - data.pipeline_load - 
+  DIMENSÃO                   REGISTROS
+2026-03-29 17:38:53 - INFO - data.pipeline_load -   -------------------------------------
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   municipios                     5,589
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   cid                           14,253
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   procedimentos                  5,394
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   especialidade                     70
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   nacionalidade                    332
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   instrucao                          4
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   raca_cor                           5
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   sexo                               3
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   vincprev                           6
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   contraceptivos                    12
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   car_int                            6
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   cbor                           2,813
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   marca_uti                         17
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   etnia                            264
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   complexidade                       3
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   tempo                          6,210
+2026-03-29 17:38:54 - INFO - data.pipeline_load - 
+  UF    PARQUETS  INTERNAÇÕES     ATENDIM.   TEMPO
+2026-03-29 17:38:54 - INFO - data.pipeline_load -   ------------------------------------------------
+2026-03-29 17:39:07 - INFO - data.pipeline_load -   AC         204      843,223      844,881   13.4s
+2026-03-29 17:39:27 - INFO - data.pipeline_load -   AL         204    2,844,294    2,960,272   19.9s
+2026-03-29 17:39:47 - INFO - data.pipeline_load -   AM         204    3,049,263    3,052,076   20.1s
+2026-03-29 17:39:59 - INFO - data.pipeline_load -   AP         204      661,638      661,638   12.2s
+2026-03-29 17:41:13 - INFO - data.pipeline_load -   BA         204   14,122,907   14,277,009   73.2s
+2026-03-29 17:41:57 - INFO - data.pipeline_load -   CE         204    8,383,557    8,484,423   44.7s
+2026-03-29 17:42:27 - INFO - data.pipeline_load -   DF         204    3,429,947    3,437,560   29.1s
+2026-03-29 17:42:51 - INFO - data.pipeline_load -   ES         204    3,948,529    3,998,702   24.8s
+2026-03-29 17:43:25 - INFO - data.pipeline_load -   GO         204    5,994,263    6,163,816   33.4s
+2026-03-29 17:44:10 - INFO - data.pipeline_load -   MA         204    7,161,154    7,250,404   45.5s
+2026-03-29 17:46:15 - INFO - data.pipeline_load -   MG         204   20,751,771   21,005,487  124.5s
+2026-03-29 17:46:39 - INFO - data.pipeline_load -   MS         204    2,869,013    2,891,068   24.2s
+2026-03-29 17:47:08 - INFO - data.pipeline_load -   MT         204    3,239,239    3,264,906   29.3s
+2026-03-29 17:47:59 - INFO - data.pipeline_load -   PA         204    8,396,331    8,398,861   50.7s
+2026-03-29 17:48:24 - INFO - data.pipeline_load -   PB         204    3,413,173    3,491,813   25.1s
+2026-03-29 17:49:20 - INFO - data.pipeline_load -   PE         204    9,279,518    9,480,518   56.2s
+2026-03-29 17:49:53 - INFO - data.pipeline_load -   PI         204    3,676,582    3,701,022   32.3s
+2026-03-29 17:52:11 - INFO - data.pipeline_load -   PR         204   13,702,029   14,015,201  138.2s
+2026-03-29 17:53:18 - INFO - data.pipeline_load -   RJ         204   11,805,628   12,485,902   66.6s
+2026-03-29 17:53:47 - INFO - data.pipeline_load -   RN         204    2,927,961    2,972,529   29.6s
+2026-03-29 17:54:07 - INFO - data.pipeline_load -   RO         204    1,864,965    1,864,965   20.3s
+2026-03-29 17:54:21 - INFO - data.pipeline_load -   RR         204      625,800      625,801   13.7s
+2026-03-29 17:55:37 - INFO - data.pipeline_load -   RS         204   12,604,636   12,683,710   75.7s
+2026-03-29 17:56:33 - INFO - data.pipeline_load -   SC         204    7,824,057    7,898,156   56.6s
+2026-03-29 17:56:57 - INFO - data.pipeline_load -   SE         204    1,633,447    1,651,201   23.9s
+2026-03-29 18:02:17 - INFO - data.pipeline_load -   SP         204   40,707,204   42,392,056  319.3s
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   TO         204    1,552,074    1,560,215   26.0s
+2026-03-29 18:02:43 - INFO - data.pipeline_load - 
+  Pós-processamento:
+2026-03-29 18:02:43 - INFO - data.pipeline_load -     Nomes: 3726/6973 hospitais com razão social
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   hospital                       6,973
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   socioeconomico                72,395
+2026-03-29 18:02:43 - INFO - data.pipeline_load - 
+==================================================
+2026-03-29 18:02:43 - INFO - data.pipeline_load - CARGA CONCLUÍDA
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   UFs:     27
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   Fatos:   197,312,203 internações | 201,514,192 atendimentos
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   Total:   398,940,744 linhas no banco
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   Banco:   /home/isadora/DataVisSUS/sihrd5/sihrd5.duckdb
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   Disco:   19332.3 MB
+2026-03-29 18:02:43 - INFO - data.pipeline_load -   Tempo:   1429.9s (23.8 min)
+2026-03-29 18:02:43 - INFO - data.pipeline_load - ==================================================
+2026-03-29 18:02:45 - INFO - data.pipeline_load -   [dbt] deps — pacotes já instalados, pulando.
+2026-03-29 18:02:45 - INFO - data.pipeline_load -   [dbt] T1 — testando sources (baseline)...
+2026-03-29 18:02:47 - INFO - data.pipeline_load -   [dbt] seed — carregando tabelas auxiliares...
+2026-03-29 18:02:49 - INFO - data.pipeline_load -   [dbt seed] [0m21:02:49  Running with dbt=1.11.6
+2026-03-29 18:02:49 - INFO - data.pipeline_load -   [dbt seed] [0m21:02:49  Encountered an error:
+2026-03-29 18:02:49 - INFO - data.pipeline_load -   [dbt seed] Runtime Error
+2026-03-29 18:02:49 - INFO - data.pipeline_load -   [dbt seed] at path []: Additional properties are not allowed ('sseeds' was unexpected)
+2026-03-29 18:02:49 - INFO - data.pipeline_load -   [dbt seed] 
+2026-03-29 18:02:49 - INFO - data.pipeline_load -   [dbt seed] Error encountered in /home/isadora/DataVisSUS/sihrd5/dbt_sih/dbt_project.yml
+2026-03-29 18:02:49 - ERROR - __main__ - Erro em Etapa 4: Carga ELT no DuckDB: dbt seed falhou — verifique o log acima
+Traceback (most recent call last):
+  File "/home/isadora/DataVisSUS/sihrd5/main.py", line 81, in main
+    STEP_FUNCTIONS[escolha]()
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 719, in main
+    pipeline_carga()
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 690, in pipeline_carga
+    raise RuntimeError("dbt seed falhou — verifique o log acima")
+RuntimeError: dbt seed falhou — verifique o log acima
+2026-03-29 18:09:19 - INFO - __main__ - Pipeline encerrado pelo usuario.
+2026-03-29 18:09:24 - INFO - __main__ - Iniciando Etapa 4: Carga ELT no DuckDB...
+2026-03-29 18:09:25 - INFO - data.pipeline_load - === PIPELINE DE CARGA SEMI-ELT ===
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   Banco:   /home/isadora/DataVisSUS/sihrd5/sihrd5.duckdb
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   Origem:  /home/isadora/DataVisSUS/sihrd5/data/raw/sih
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   UFs:     AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO (27)
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   Schema: 20 tabelas criadas
+2026-03-29 18:09:25 - INFO - data.pipeline_load - 
+  DIMENSÃO                   REGISTROS
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   -------------------------------------
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   municipios                     5,589
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   cid                           14,253
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   procedimentos                  5,394
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   especialidade                     70
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   nacionalidade                    332
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   instrucao                          4
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   raca_cor                           5
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   sexo                               3
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   vincprev                           6
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   contraceptivos                    12
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   car_int                            6
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   cbor                           2,813
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   marca_uti                         17
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   etnia                            264
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   complexidade                       3
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   tempo                          6,210
+2026-03-29 18:09:25 - INFO - data.pipeline_load - 
+  UF    PARQUETS  INTERNAÇÕES     ATENDIM.   TEMPO
+2026-03-29 18:09:25 - INFO - data.pipeline_load -   ------------------------------------------------
+2026-03-29 18:09:39 - INFO - data.pipeline_load -   AC         204      843,223      844,881   13.7s
+2026-03-29 18:09:59 - INFO - data.pipeline_load -   AL         204    2,844,294    2,960,272   20.0s
+2026-03-29 18:10:22 - INFO - data.pipeline_load -   AM         204    3,049,263    3,052,076   22.4s
+2026-03-29 18:10:36 - INFO - data.pipeline_load -   AP         204      661,638      661,638   14.3s
+2026-03-29 18:11:53 - INFO - data.pipeline_load -   BA         204   14,122,907   14,277,009   77.5s
+2026-03-29 18:12:46 - INFO - data.pipeline_load -   CE         204    8,383,557    8,484,423   52.8s
+2026-03-29 18:13:11 - INFO - data.pipeline_load -   DF         204    3,429,947    3,437,560   24.3s
+2026-03-29 18:13:35 - INFO - data.pipeline_load -   ES         204    3,948,529    3,998,702   24.2s
+2026-03-29 18:14:14 - INFO - data.pipeline_load -   GO         204    5,994,263    6,163,816   39.1s
+2026-03-29 18:14:54 - INFO - data.pipeline_load -   MA         204    7,161,154    7,250,404   39.7s
+2026-03-29 18:16:34 - INFO - data.pipeline_load -   MG         204   20,751,771   21,005,487  100.8s
+2026-03-29 18:17:04 - INFO - data.pipeline_load -   MS         204    2,869,013    2,891,068   29.4s
+2026-03-29 18:17:37 - INFO - data.pipeline_load -   MT         204    3,239,239    3,264,906   32.9s
+2026-03-29 18:18:20 - INFO - data.pipeline_load -   PA         204    8,396,331    8,398,861   43.6s
+2026-03-29 18:18:45 - INFO - data.pipeline_load -   PB         204    3,413,173    3,491,813   25.1s
+2026-03-29 18:19:42 - INFO - data.pipeline_load -   PE         204    9,279,518    9,480,518   56.2s
+2026-03-29 18:20:10 - INFO - data.pipeline_load -   PI         204    3,676,582    3,701,022   28.4s
+2026-03-29 18:21:30 - INFO - data.pipeline_load -   PR         204   13,702,029   14,015,201   79.7s
+2026-03-29 18:22:41 - INFO - data.pipeline_load -   RJ         204   11,805,628   12,485,902   71.5s
+2026-03-29 18:23:05 - INFO - data.pipeline_load -   RN         204    2,927,961    2,972,529   23.3s
+2026-03-29 18:23:29 - INFO - data.pipeline_load -   RO         204    1,864,965    1,864,965   24.2s
+2026-03-29 18:23:43 - INFO - data.pipeline_load -   RR         204      625,800      625,801   13.8s
+2026-03-29 18:24:54 - INFO - data.pipeline_load -   RS         204   12,604,636   12,683,710   70.9s
+2026-03-29 18:25:45 - INFO - data.pipeline_load -   SC         204    7,824,057    7,898,156   50.9s
+2026-03-29 18:26:10 - INFO - data.pipeline_load -   SE         204    1,633,447    1,651,201   25.4s
+2026-03-29 18:31:21 - INFO - data.pipeline_load -   SP         204   40,707,204   42,392,056  310.8s
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   TO         204    1,552,074    1,560,215   23.9s
+2026-03-29 18:31:46 - INFO - data.pipeline_load - 
+  Pós-processamento:
+2026-03-29 18:31:46 - INFO - data.pipeline_load -     Nomes: 3726/6973 hospitais com razão social
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   hospital                       6,973
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   socioeconomico                72,395
+2026-03-29 18:31:46 - INFO - data.pipeline_load - 
+==================================================
+2026-03-29 18:31:46 - INFO - data.pipeline_load - CARGA CONCLUÍDA
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   UFs:     27
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   Fatos:   197,312,203 internações | 201,514,192 atendimentos
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   Total:   398,940,744 linhas no banco
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   Banco:   /home/isadora/DataVisSUS/sihrd5/sihrd5.duckdb
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   Disco:   19320.3 MB
+2026-03-29 18:31:46 - INFO - data.pipeline_load -   Tempo:   1342.3s (22.4 min)
+2026-03-29 18:31:46 - INFO - data.pipeline_load - ==================================================
+2026-03-29 18:31:48 - INFO - data.pipeline_load -   [dbt] deps — pacotes já instalados, pulando.
+2026-03-29 18:31:48 - INFO - data.pipeline_load -   [dbt] T1 — testando sources (baseline)...
+2026-03-29 18:31:51 - INFO - data.pipeline_load -   [dbt] seed — carregando tabelas auxiliares...
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] [0m21:31:52  Running with dbt=1.11.6
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] [0m21:31:52  Registered adapter: duckdb=1.10.1
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] [0m21:31:52  Unable to do partial parsing because a project config has changed
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] [0m21:31:52  Encountered an error:
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] Parsing Error
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] Error reading dbt_sih: staging/_stg_internacoes.yml - Runtime Error
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] Syntax error near line 25
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] ------------------------------
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] 22 |               field: CID
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] 23 |
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] 24 |       - name: DIAGSEC3
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] 25 |         description: "Código do diagnóstico secundário 3, preenchido com NULL quando ausente
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] 26 |         tests:
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] 27 |           - relationship:
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] 28 |               to: ref('stg_cid')
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] 
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] Raw Error:
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] ------------------------------
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] while parsing a block mapping
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] in "<unicode string>", line 17, column 9
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] did not find expected key
+2026-03-29 18:31:53 - INFO - data.pipeline_load -   [dbt seed] in "<unicode string>", line 25, column 23
+2026-03-29 18:31:53 - ERROR - __main__ - Erro em Etapa 4: Carga ELT no DuckDB: dbt seed falhou — verifique o log acima
+Traceback (most recent call last):
+  File "/home/isadora/DataVisSUS/sihrd5/main.py", line 81, in main
+    STEP_FUNCTIONS[escolha]()
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 719, in main
+    pipeline_carga()
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 690, in pipeline_carga
+    raise RuntimeError("dbt seed falhou — verifique o log acima")
+RuntimeError: dbt seed falhou — verifique o log acima
+2026-03-29 18:49:51 - INFO - __main__ - Iniciando Etapa 4: Carga ELT no DuckDB...
+2026-03-29 18:49:52 - INFO - data.pipeline_load - === PIPELINE DE CARGA SEMI-ELT ===
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   Banco:   /home/isadora/DataVisSUS/sihrd5/sihrd5.duckdb
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   Origem:  /home/isadora/DataVisSUS/sihrd5/data/raw/sih
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   UFs:     AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO (27)
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   Schema: 20 tabelas criadas
+2026-03-29 18:49:52 - INFO - data.pipeline_load - 
+  DIMENSÃO                   REGISTROS
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   -------------------------------------
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   municipios                     5,589
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   cid                           14,253
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   procedimentos                  5,394
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   especialidade                     70
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   nacionalidade                    332
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   instrucao                          4
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   raca_cor                           5
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   sexo                               3
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   vincprev                           6
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   contraceptivos                    12
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   car_int                            6
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   cbor                           2,813
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   marca_uti                         17
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   etnia                            264
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   complexidade                       3
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   tempo                          6,210
+2026-03-29 18:49:52 - INFO - data.pipeline_load - 
+  UF    PARQUETS  INTERNAÇÕES     ATENDIM.   TEMPO
+2026-03-29 18:49:52 - INFO - data.pipeline_load -   ------------------------------------------------
+2026-03-29 18:50:02 - CRITICAL - data.pipeline_load - Falha no pipeline: Query interrupted
+KeyboardInterrupt
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 593, in pipeline_carga
+    n_inter, n_atend, df_hosp = processar_uf(con, uf, raw_dir, id_offset)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 442, in processar_uf
+    n_raw, n_atend, df_hosp = _processar_chunk(con, chunk, current_offset)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 332, in _processar_chunk
+    con.execute('INSERT INTO "_staging_internacoes" BY NAME SELECT * FROM df_staging')
+RuntimeError: Query interrupted
+2026-03-29 18:50:02 - ERROR - __main__ - Erro em Etapa 4: Carga ELT no DuckDB: Query interrupted
+KeyboardInterrupt
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/isadora/DataVisSUS/sihrd5/main.py", line 81, in main
+    STEP_FUNCTIONS[escolha]()
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 719, in main
+    pipeline_carga()
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 593, in pipeline_carga
+    n_inter, n_atend, df_hosp = processar_uf(con, uf, raw_dir, id_offset)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 442, in processar_uf
+    n_raw, n_atend, df_hosp = _processar_chunk(con, chunk, current_offset)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/isadora/DataVisSUS/sihrd5/src/data/pipeline_load.py", line 332, in _processar_chunk
+    con.execute('INSERT INTO "_staging_internacoes" BY NAME SELECT * FROM df_staging')
+RuntimeError: Query interrupted
+2026-03-29 18:50:03 - INFO - __main__ - Pipeline encerrado pelo usuario.
+2026-03-29 18:50:11 - INFO - __main__ - Iniciando Etapa 4: Carga ELT no DuckDB...
+2026-03-29 18:50:11 - INFO - data.pipeline_load - === PIPELINE DE CARGA SEMI-ELT ===
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   Banco:   /home/isadora/DataVisSUS/sihrd5/sihrd5.duckdb
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   Origem:  /home/isadora/DataVisSUS/sihrd5/data/raw/sih
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   UFs:     AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO (27)
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   Schema: 20 tabelas criadas
+2026-03-29 18:50:11 - INFO - data.pipeline_load - 
+  DIMENSÃO                   REGISTROS
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   -------------------------------------
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   municipios                     5,589
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   cid                           14,253
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   procedimentos                  5,394
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   especialidade                     70
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   nacionalidade                    332
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   instrucao                          4
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   raca_cor                           5
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   sexo                               3
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   vincprev                           6
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   contraceptivos                    12
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   car_int                            6
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   cbor                           2,813
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   marca_uti                         17
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   etnia                            264
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   complexidade                       3
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   tempo                          6,210
+2026-03-29 18:50:11 - INFO - data.pipeline_load - 
+  UF    PARQUETS  INTERNAÇÕES     ATENDIM.   TEMPO
+2026-03-29 18:50:11 - INFO - data.pipeline_load -   ------------------------------------------------
+2026-03-29 18:50:27 - INFO - data.pipeline_load -   AC         204      843,223      844,881   15.5s
+2026-03-29 18:50:48 - INFO - data.pipeline_load -   AL         204    2,844,294    2,960,272   21.6s
+2026-03-29 18:51:08 - INFO - data.pipeline_load -   AM         204    3,049,263    3,052,076   19.3s
+2026-03-29 18:51:19 - INFO - data.pipeline_load -   AP         204      661,638      661,638   11.7s
+2026-03-29 18:52:34 - INFO - data.pipeline_load -   BA         204   14,122,907   14,277,009   74.2s
+2026-03-29 18:53:19 - INFO - data.pipeline_load -   CE         204    8,383,557    8,484,423   45.3s
+2026-03-29 18:53:49 - INFO - data.pipeline_load -   DF         204    3,429,947    3,437,560   30.5s
+2026-03-29 18:54:14 - INFO - data.pipeline_load -   ES         204    3,948,529    3,998,702   24.7s
+2026-03-29 18:54:55 - INFO - data.pipeline_load -   GO         204    5,994,263    6,163,816   40.3s
+2026-03-29 18:55:39 - INFO - data.pipeline_load -   MA         204    7,161,154    7,250,404   44.2s
+2026-03-29 18:57:26 - INFO - data.pipeline_load -   MG         204   20,751,771   21,005,487  106.7s
+2026-03-29 18:57:50 - INFO - data.pipeline_load -   MS         204    2,869,013    2,891,068   24.1s
+2026-03-29 18:58:14 - INFO - data.pipeline_load -   MT         204    3,239,239    3,264,906   24.7s
+2026-03-29 18:59:02 - INFO - data.pipeline_load -   PA         204    8,396,331    8,398,861   47.5s
+2026-03-29 18:59:26 - INFO - data.pipeline_load -   PB         204    3,413,173    3,491,813   24.5s
+2026-03-29 19:00:22 - INFO - data.pipeline_load -   PE         204    9,279,518    9,480,518   55.7s
+2026-03-29 19:00:59 - INFO - data.pipeline_load -   PI         204    3,676,582    3,701,022   37.1s
+2026-03-29 19:02:22 - INFO - data.pipeline_load -   PR         204   13,702,029   14,015,201   83.1s
+2026-03-29 19:03:33 - INFO - data.pipeline_load -   RJ         204   11,805,628   12,485,902   70.5s
+2026-03-29 19:03:57 - INFO - data.pipeline_load -   RN         204    2,927,961    2,972,529   23.8s
